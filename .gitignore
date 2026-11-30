@@ -1,0 +1,8 @@
+﻿build/
+build_*/
+.cache/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
