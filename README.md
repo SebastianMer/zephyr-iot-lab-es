@@ -1,5 +1,3 @@
-# 1. Crear el README.md principal
-@'
 # 🚀 Zephyr RTOS v4.X para IoT Industrial (Guía Práctica en Español)
 
 Repositorio abierto de aprendizaje y referencia sobre el desarrollo de firmware embebido industrial utilizando **Zephyr RTOS v4.X**, estructurado bajo una metodología de disección de ejemplos (*Example-Driven Learning*) y portabilidad multi-arquitectura.
