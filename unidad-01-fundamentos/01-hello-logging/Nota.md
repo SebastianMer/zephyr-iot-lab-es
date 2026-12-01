@@ -8,6 +8,4 @@
 
 4. **main.c** es unica y esclusivamente la logica que se ejecuta en el MCU.
 
-5. **west** es quien sincroniza los sdks de los fabricants (HAL) con el sdk de zephyr que junto a cmake y ninja realizan la compilacion segun el hardware(Devicetree y overlay) y segun los drivers (kconfig)
-
-
+5. **west** es quien sincroniza los sdks de los fabricants (HAL) con el sdk de zephyr que junto a cmake y ninja realizan la compilacion segun el hardware(Devicetree y overlay) y segun los drivers (kconfig).
