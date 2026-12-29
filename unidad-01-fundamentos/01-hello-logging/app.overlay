@@ -1,0 +1,13 @@
+/ {
+	chosen {
+		/* Redirigimos la salida estándar de consola hacia el USB virtual */
+		zephyr,console = &cdc_acm_uart0;
+	};
+};
+
+/* Habilitamos el controlador USB y creamos el puerto serial virtual */
+&zephyr_udc0 {
+	cdc_acm_uart0: cdc_acm_uart0 {
+		compatible = "zephyr,cdc-acm-uart";
+	};
+};
