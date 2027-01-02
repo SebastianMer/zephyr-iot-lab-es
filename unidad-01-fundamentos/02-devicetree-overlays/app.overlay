@@ -1,0 +1,20 @@
+/ {
+	/*Remover en caso de tener placa con chip USB */
+	chosen {
+		zephyr,console = &cdc_acm_uart0;
+	};
+
+	aliases {
+		/* Alias personalizado para no escribir números de pin en main.c (Este debe existir para un correcto funcionamiento) */
+		led-placa = &led0;
+		/*led-placa = &green_led_2; ---> Para stm nucleo*/
+	};
+};
+
+/*Remover en caso de tener placa con con chip USB */
+&zephyr_udc0 {
+	cdc_acm_uart0: cdc_acm_uart0 {
+		compatible = "zephyr,cdc-acm-uart";
+	};
+};
+
